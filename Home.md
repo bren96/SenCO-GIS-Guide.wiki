@@ -1,7 +1,7 @@
 ## Guide to the Guides
 
 Regular Operations
-- [Seneca County GeoLibrary]
+- [Seneca County GeoLibrary](https://github.com/bren96/SenCO-GIS-Guide/wiki/Seneca-County-GeoLibrary)
 - Seneca County Land Use Dataset
 - Seneca County Parcel Layer
 - Address Assignment & Address Point Layer
